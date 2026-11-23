@@ -1,4 +1,4 @@
-#include <stdio.h>
+#include <stdio.h>//99乘法表
 void printTable();
 int main()
 {

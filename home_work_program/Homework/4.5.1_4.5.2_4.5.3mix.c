@@ -1,4 +1,4 @@
-#include<stdio.h>
+#include<stdio.h>//三种方法实现累加
 int main()
 {	int a,sum1,n,n1,n2;
 	a=1;sum1=0;

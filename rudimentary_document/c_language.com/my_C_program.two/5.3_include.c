@@ -1,5 +1,5 @@
 #include<stdio.h>
-#include"../my_define_function/sum.h"//../为退出当前函数所在的文件夹
+#include"../my_define_function_/sum.h"//../为退出当前函数所在的文件夹
 int main()
 {   long a,b;
     printf("请输入两个数求和：");
