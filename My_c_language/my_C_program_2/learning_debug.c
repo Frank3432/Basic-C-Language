@@ -1,4 +1,5 @@
-#include<stdio.h>//合并分支
+//此文件主要练习调试
+#include<stdio.h>
 int main()
 {
     int a=2,b=0,c;
